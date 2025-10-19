@@ -177,3 +177,4 @@ Thumbs.db
 .DS_Store
 
 misc/onnx-export/models/*onnx
+*.mp3
